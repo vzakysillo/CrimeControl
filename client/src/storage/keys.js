@@ -1,0 +1,6 @@
+export const STORAGE_KEYS = {
+  SELECTED_DATE: "SELECTED_DATE",
+  LAST_LOCATION: "LAST_LOCATION",
+};
+
+export const BASE_URL = "http://192.168.0.150:3001";

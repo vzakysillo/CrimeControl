@@ -1,0 +1,71 @@
+{
+  "crime_control": "Контроль злочинства",
+
+  "violations": "Правопорушення",
+
+  "calendar": "Календар",
+  "map": "Мапа",
+  "new": "Нове",
+  "settings": "Налаштування",
+  "language": "Мова",
+  "about": "Про додаток",
+  "home": "Головна",
+  "new_title": "Нове правопорушення",
+  "description": "Опис",
+  "save": "Зберегти",
+  "created": "Правопорушення збережено",
+  "today": "Сьогодні",
+  "description_placeholder": "Введіть опис...",
+  "take_photo": "Зробити фото",
+  "success": "Успіх",
+  "error": "Помилка",
+  "description_empty": "Опис не може бути пустим",
+  "save_failed": "Не вдалося зберегти порушення",
+  "permission_denied": "Доступ заборонено",
+  "permission_required": "Потрібен дозвіл",
+  "location_required": "Необхідний доступ до локації",
+  "camera_required": "Необхідний доступ до камери",
+  "loading": "Завантаження...",
+  "you_are_here": "Ви тут",
+  "violation": "Правопорушення",
+  "refresh": "Оновити",
+  "date": "Дата",
+  "photo": "Фото",
+  "location": "Локація",
+  "status": "Статус",
+
+  "email": "Email",
+  "password": "Пароль",
+  "confirm_password": "Підтвердіть пароль",
+  "passwords_not_match": "Паролі не сходяться",
+  "login": "Увійти",
+  "register": "Зареєструватися",
+  "name": "Ім'я",
+  "wrong_data": "Невірні дані",
+  "server_unavailable": "Сервер недоступний",
+  "account_created": "Акаунт створено",
+  "logout": "Вийти",
+  "cancel": "Скасувати",
+  "succesfull_login": "Ви увійшли",
+  "auth_needed": "Ви маєте зареєструватися для додання правопорушення",
+  "profile": "Профіль",
+
+  "noViolations": "Немає правопорушень",
+
+  "password_min_6": "Пароль має бути 6 або більше символів",
+  "select_category": "Будь ласка, оберіть категорію",
+
+  "category": "Категорія",
+  "categories": {
+    "accident": "ДТП",
+    "parking": "Паркування",
+    "garbage": "Сміття",
+    "other": "Інше"
+  },
+
+  "statuses": {
+    "pending": "Очікує",
+    "approved": "Схвалено",
+    "rejected": "Відхилено"
+  }
+}

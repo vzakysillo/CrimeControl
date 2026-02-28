@@ -1,0 +1,71 @@
+{
+  "crime_control": "Crime Control",
+
+  "violations": "Violations",
+
+  "calendar": "Calendar",
+  "map": "Map",
+  "new": "New",
+  "settings": "Settings",
+  "language": "Language",
+  "about": "About",
+  "home": "Home",
+  "new_title": "New Submission",
+  "description": "Description",
+  "save": "Save",
+  "created": "Submission saved",
+  "today": "Today",
+  "description_placeholder": "Enter description...",
+  "take_photo": "Take a photo",
+  "success": "Success",
+  "error": "Error",
+  "description_empty": "Description cannot be empty",
+  "save_failed": "Failed to save submission",
+  "permission_denied": "Permission Denied",
+  "permission_required": "Permission Required",
+  "location_required": "Location access is required",
+  "camera_required": "Camera access is required",
+  "loading": "Loading...",
+  "you_are_here": "You are here",
+  "violation": "Submission",
+  "refresh": "Refresh",
+  "date": "Date",
+  "photo": "Photo",
+  "location": "Location",
+  "status": "Status",
+
+  "email": "Email",
+  "password": "Password",
+  "confirm_password": "Confirm password",
+  "passwords_not_match": "Passwords do not match",
+  "login": "Login",
+  "register": "Register",
+  "name": "Name",
+  "wrong_data": "Incorrect data",
+  "server_unavailable": "Server unavailable",
+  "account_created": "Account created",
+  "logout": "Logout",
+  "cancel": "Cancel",
+  "succesfull_login": "You are logged in",
+  "auth_needed": "You must login to add a submission",
+  "profile": "Profile",
+
+  "noViolations": "No submissions yet",
+
+  "password_min_6": "Password must be 6 or longer characters",
+  "select_category": "Please select a category",
+
+  "category": "Category",
+  "categories": {
+    "accident": "Accident",
+    "parking": "Parking",
+    "garbage": "Garbage",
+    "other": "Other"
+  },
+
+  "statuses": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected"
+  }
+}
